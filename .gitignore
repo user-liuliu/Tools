@@ -1,0 +1,11 @@
+# AI 协作文档，不入库
+GLOSSARY.md
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
